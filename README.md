@@ -40,7 +40,28 @@
 </div>
 <br/>
 <hr/>
- 
+
+ <h2 align="center">📊 GitHub Contribution Activity</h2>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/40916c/deepankarsingh106"
+    alt="GitHub Contribution Heatmap"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=deepankarsingh106&theme=github-compact&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
+</p>
+
+<hr/>
+
+
 
 <div align="center">
   <h2>🐍 My Contributions 🐍</h2>
