@@ -7,81 +7,53 @@
     alt="Telecommuting"
   />
 </p>
-
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=38&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Deepankar+Singh!" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=38&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Deepankar+Singh!;" />
 </h3>
 
-<h3 align="center">💻 Pre-Final Year CSE Student @ MNIT Jaipur, India</h3>
+
+<h3 align="center"> 💻 Pre-Final Year CSE Student @ MNIT Jaipur,India </h3>
 
 <br/>
 
 <div align="center">
-
-🔭 Building Scalable Backend Applications
+    
+  🔭 Building Scalable Backend Applications
 
 🌱 Backend Developer
 
 ⚡ Competitive Programmer
-
-<h3 align="center">🏆 Currently Learning</h3>
+  
+ <h3 align="center">🏆 Currently Learning</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&lines=REST+API+Development;Node.js+%7C+Express.js;Authentication+%7C+MongoDB;AI+Integration+with+LLM+APIs;Docker+%7C+AWS+Cloud" />
 </p>
 
-</div>
+  </div>
+ <hr/>
 
-<hr/>
-
-<h2 align="center">⚒️ Languages • Frameworks • Tools ⚒️</h2>
-
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
-
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,nodejs,express,mongodb,mysql,nextjs,python,git,github,linux,docker,vscode" />
 </div>
-
 <br/>
-
 <hr/>
-
-<h2 align="center">📊 GitHub Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/40916c/deepankarsingh106"
-    alt="GitHub Contribution Heatmap"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=deepankarsingh106&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Activity Graph"
-  />
-</p>
-
-<hr/>
+ 
 
 <div align="center">
+  <h2>🐍 My Contributions 🐍</h2>
 
-<h2>🐍 My Contributions 🐍</h2>
-
-<img
-  alt="Snake eating my contributions"
-  src="https://raw.githubusercontent.com/deepankarsingh106/deepankarsingh106/output/github-contribution-grid-snake-dark.svg"
-/>
-
+  <img
+    alt="snake eating my contributions"
+    src="https://raw.githubusercontent.com/deepankarSingh106/deepankarSingh106/output/github-contribution-grid-snake-dark.svg"
+  />
+<br/><br/><br/>
 </div>
 
-<br/>
-
-<hr/>
-
-<h2 align="center">📈 GitHub Statistics</h2>
+--- 
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <table align="center">
   <tr>
@@ -111,9 +83,13 @@
   </tr>
 </table>
 
-<hr/>
+<hr>
+
+
 
 <h2 align="center">🌐 Connect With Me</h2>
+
+
 
 <p align="center">
   <a href="mailto:deepankarsingh106@gmail.com">
@@ -129,14 +105,14 @@
   </a>
 </p>
 
-<hr/>
+<hr>
 
 <div align="center">
 
-<h2>⭐ Thanks for Visiting My Profile! ⭐</h2>
+<h2> ⭐ Thanks for Visiting my Profile! ⭐ </h2>
 
-<i>Always learning. Always building.</i>
+<i>Always learning. Always building.<i>
 
 </div>
 
-<hr/>
+<hr>
