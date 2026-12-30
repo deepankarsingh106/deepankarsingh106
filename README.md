@@ -134,7 +134,7 @@
 
 <i>Always learning. Always building.<i>
 
-  ![Wave footer](https://capsule-render.vercel.app/api?type=waving&color=0:0A1F44,100:1E4FA3&height=100&section=footer)
+ ![Wave footer](https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:79C0FF&height=100&section=footer)
 </div>
 
 <hr>
