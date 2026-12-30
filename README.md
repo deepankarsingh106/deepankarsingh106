@@ -1,4 +1,4 @@
-```html
+
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=deepankarsingh106.deepankarsingh106" />
 
 <p align="center">
